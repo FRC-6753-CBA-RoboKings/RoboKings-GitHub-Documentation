@@ -24,4 +24,5 @@
 ## 7b. When committing with a lab computer, tag everyone involved with the commit using the "Add contributors" feature"
 > This compliments the lab computer account by showing everyone in the code team that was involved with proposed changes later on.
 
-
+## 8. Significant programming changes must include appropriate documentation written by the students responsible for those changes.
+> This includes updating existing documentation whenever the implementation changes sufficiently to make it inaccurate.
