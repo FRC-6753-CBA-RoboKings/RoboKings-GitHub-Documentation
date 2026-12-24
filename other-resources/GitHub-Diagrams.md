@@ -2,7 +2,7 @@
 <details>
 <summary>📷 Show labeled screenshot</summary>
 
-![GitHub Desktop Home Page](img/githubdesktop_overview.png)
+![GitHub Desktop Home Page](/img/githubdesktop_overview.png)
 
 </details>
 
@@ -10,7 +10,7 @@
 <details>
 <summary>📷 Show labeled screenshot</summary>
 
-![GitHub Desktop Commit Menu](img/githubdesktop_commits.png)
+![GitHub Desktop Commit Menu](/img/githubdesktop_commits.png)
 
 </details>
 
@@ -18,7 +18,7 @@
 <details>
 <summary>📷 Show labeled screenshot</summary>
 
-![GitHub Desktop Essential Menus](img/githubdesktop_menus.png)
+![GitHub Desktop Essential Menus](/img/githubdesktop_menus.png)
 
 </details>
 
@@ -26,6 +26,6 @@
 <details>
 <summary>📷 Show labeled screenshot</summary>
 
-![GitHub Repository Page](img/github_repo-overview.png)
+![GitHub Repository Page](/img/github_repo-overview.png)
 
 </details>
